@@ -1,0 +1,126 @@
+@use '../utils/vars';
+
+.header {
+  &-logo {
+    font-weight: 800;
+    font-size: 24px;
+    line-height: 1.1;
+    background: vars.$color-accent-text;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+
+    @media screen and (min-width: 1400px) {
+      font-size: 34px;
+    }
+  }
+
+  &-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 20px;
+  }
+
+  &-links {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+  }
+
+  &-login {
+    display: none;
+    padding: 10px 56px;
+    background: vars.$color-accent-text;
+    border-radius: 700px;
+    color: vars.$color-text-title;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.2;
+
+    @media screen and (min-width: 1400px) {
+      display: inline-block;
+    }
+  }
+
+  &-basket {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: vars.$color-accent-text;
+
+    & svg {
+      width: 21px;
+      height: 20px;
+      fill: vars.$color-text-title;
+    }
+  }
+}
+.nav {
+  display: none;
+
+  @media screen and (min-width: 1400px) {
+    display: block;
+  }
+
+  &-list {
+    display: flex;
+    gap: 80px;
+    align-items: center;
+  }
+
+  &-link {
+    font-size: 18px;
+    line-height: 1.1;
+    transition: color 0.2s linear;
+
+    &:hover,
+    &:focus {
+      background: vars.$color-accent-text;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    &-active {
+      background: vars.$color-accent-text;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      position: relative;
+
+      &::after {
+        content: '';
+        display: block;
+        width: 6px;
+        height: 6px;
+        position: absolute;
+        bottom: -7px;
+        left: 22px;
+        border-radius: 50%;
+        background: vars.$color-accent-text;
+      }
+    }
+  }
+}
+
+.burger-menu {
+  @media screen and (min-width: 1400px) {
+    display: none;
+  }
+
+  & span {
+    display: block;
+    width: 27px;
+    height: 2px;
+    background: vars.$color-accent-text;
+    border-radius: 1px;
+  }
+
+  & span:not(:last-child) {
+    margin-bottom: 8px;
+  }
+}

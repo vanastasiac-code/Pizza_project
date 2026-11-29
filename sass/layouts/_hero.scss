@@ -1,0 +1,151 @@
+@use '../utils/vars';
+
+.hero {
+  padding-top: 53px;
+
+  &-images {
+    margin: 0 64px;
+    width: 244px;
+    height: 365px;
+    object-fit: contain;
+    border-radius: 25px;
+    box-shadow: 0px 2.13px 17.61px 0px rgba(255, 78, 21, 0.29);
+
+    & img {
+      width: 100%;
+      border-radius: 25px;
+    }
+  }
+
+  &-content {
+    padding-top: 76px;
+
+    & > p {
+      font-size: 14px;
+      margin-top: 24px;
+
+      & span {
+        color: vars.$color-text-title;
+      }
+    }
+  }
+
+  &-title {
+    font-weight: 800;
+    font-size: 48px;
+    line-height: 1.2;
+    color: vars.$color-text-title;
+  }
+
+  &-links {
+    display: flex;
+    padding-top: 11px;
+
+    &-order {
+      padding: 12px 51px;
+      font-family: Mulish;
+      font-weight: 500;
+      font-size: 16px;
+      line-height: 1.2;
+      color: vars.$color-text-title;
+      background: vars.$color-accent-text-reverse;
+      border-radius: 72px;
+    }
+
+    &-menu {
+      margin-left: -54px;
+      position: relative;
+      padding: 14px 25px 13px 66px;
+      font-weight: 500;
+      font-size: 14px;
+      line-height: 1.2;
+      background: vars.$color-accent-text;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+
+      &::before {
+        content: '';
+        position: absolute;
+        z-index: -10;
+        inset: 0;
+        padding: 2px;
+        border-radius: 72px;
+        background: vars.$color-accent-border;
+        -webkit-mask:
+          linear-gradient(#fff 0 0) content-box,
+          linear-gradient(#fff 0 0);
+        -webkit-mask-composite: xor;
+        mask-composite: exclude;
+        pointer-events: none;
+      }
+    }
+  }
+
+  &-cooking {
+    padding-top: 32px;
+
+    & > p {
+      font-size: 14px;
+      line-height: 1.3;
+    }
+
+    &-img {
+      position: relative;
+      width: 194px;
+      height: 138px;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0px 2.85px 20.69px 0px rgba(255, 78, 21, 0.1);
+
+      img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 16px;
+      }
+
+      &::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background-color: rgba(29, 8, 0, 0.5);
+        z-index: 1;
+      }
+
+      &::after {
+        content: '';
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        border: 3px solid transparent;
+        background:
+          linear-gradient(#000, #000) padding-box,
+          linear-gradient(261.69deg, #ff5924 12.12%, #ffa229 86.72%) border-box;
+        box-shadow: 0px 2.85px 17.13px 0px rgba(255, 61, 0, 0.67);
+        z-index: 2;
+      }
+    }
+  }
+}
+
+.play-icon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 25px;
+  height: 25px;
+  z-index: 3;
+
+  svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+}

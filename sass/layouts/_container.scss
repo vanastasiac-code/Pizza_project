@@ -1,0 +1,19 @@
+@use '../utils/vars';
+
+body {
+  background: vars.$color-back;
+  color: vars.$color-text-main;
+  font-family: 'Mulish', sans-serif;
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+.container {
+  max-width: 426px;
+  margin: 0 auto;
+  padding: 0 24px;
+
+  @media screen and (min-width: 1400px) {
+    max-width: 1378px;
+  }
+}

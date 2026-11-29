@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pizzashop</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/modern-normalize@3.0.1/modern-normalize.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;500;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/main.min.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header-nav">
+        <a href="./index.html" class="header-logo">pizzashop</a>
+        <nav class="nav">
+          <ul class="nav-list">
+            <li><a href="#" class="nav-link nav-link-active">Home</a></li>
+            <li><a href="#" class="nav-link">Menu</a></li>
+            <li><a href="#" class="nav-link">Events</a></li>
+            <li><a href="#" class="nav-link">About us</a></li>
+          </ul>
+        </nav>
+        <div class="header-links">
+          <a href="#" class="header-login">Log in</a>
+          <a href="#" class="header-basket">
+            <svg>
+              <use href="./images/sprite.svg#icon-bag"></use>
+            </svg>
+          </a>
+          <div class="burger-menu"><span></span><span></span><span></span></div>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="container">
+          <div class="hero-images">
+            <img src="./images/hero-banner.png" alt="Pizza with souse" />
+          </div>
+          <div class="hero-content">
+            <h1 class="hero-title">The Fastest Pizza Delivery</h1>
+            <p>
+              We will deliver juicy pizza for your family in 30 minutes, if the
+              courier is late - <span>pizza is free</span>!
+            </p>
+            <div class="hero-links">
+              <a href="#" class="hero-links-order">To order</a>
+              <a href="#" class="hero-links-menu">Pizza-Menu</a>
+            </div>
+            <div class="hero-cooking">
+              <p>Cooking process:</p>
+              <div class="hero-cooking-img">
+                <img src="./images/cooking-hero.jpg" alt="Cooking process" />
+                <span class="play-icon">
+                  <svg viewBox="0 0 40 40" fill="none">
+                    <defs>
+                      <linearGradient
+                        id="playGradient"
+                        x1="0"
+                        y1="0"
+                        x2="40"
+                        y2="40"
+                      >
+                        <stop offset="0%" stop-color="#FFA229" />
+                        <stop offset="100%" stop-color="#FF5924" />
+                      </linearGradient>
+                    </defs>
+
+                    <path
+                      d="M12 7.5C12 6.3 13.3 5.6 14.4 6.2L34 17.5C35.5 18.4 35.5 20.6 34 21.5L14.4 32.8C13.3 33.4 12 32.7 12 31.5V7.5Z"
+                      stroke="url(#playGradient)"
+                      stroke-width="3"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
