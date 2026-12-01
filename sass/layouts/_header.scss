@@ -1,11 +1,11 @@
-@use '../utils/vars';
+@use '../utils' as *;
 
 .header {
   &-logo {
     font-weight: 800;
     font-size: 24px;
     line-height: 1.1;
-    background: vars.$color-accent-text;
+    background: $color-accent-text;
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
@@ -31,9 +31,9 @@
   &-login {
     display: none;
     padding: 10px 56px;
-    background: vars.$color-accent-text;
+    background: $color-accent-text;
     border-radius: 700px;
-    color: vars.$color-text-title;
+    color: $color-text-title;
     font-size: 18px;
     font-weight: 500;
     line-height: 1.2;
@@ -50,12 +50,12 @@
     width: 30px;
     height: 30px;
     border-radius: 50%;
-    background: vars.$color-accent-text;
+    background: $color-accent-text;
 
     & svg {
       width: 21px;
       height: 20px;
-      fill: vars.$color-text-title;
+      fill: $color-text-title;
     }
   }
 }
@@ -79,14 +79,14 @@
 
     &:hover,
     &:focus {
-      background: vars.$color-accent-text;
+      background: $color-accent-text;
       -webkit-background-clip: text;
       background-clip: text;
       color: transparent;
     }
 
     &-active {
-      background: vars.$color-accent-text;
+      background: $color-accent-text;
       -webkit-background-clip: text;
       background-clip: text;
       color: transparent;
@@ -101,7 +101,7 @@
         bottom: -7px;
         left: 22px;
         border-radius: 50%;
-        background: vars.$color-accent-text;
+        background: $color-accent-text;
       }
     }
   }
@@ -116,7 +116,7 @@
     display: block;
     width: 27px;
     height: 2px;
-    background: vars.$color-accent-text;
+    background: $color-accent-text;
     border-radius: 1px;
   }
 

@@ -41,7 +41,7 @@
     </header>
     <main>
       <section class="hero">
-        <div class="container">
+        <div class="container hero-container">
           <div class="hero-images">
             <img src="./images/hero-banner.png" alt="Pizza with souse" />
           </div>
@@ -51,41 +51,203 @@
               We will deliver juicy pizza for your family in 30 minutes, if the
               courier is late - <span>pizza is free</span>!
             </p>
-            <div class="hero-links">
-              <a href="#" class="hero-links-order">To order</a>
-              <a href="#" class="hero-links-menu">Pizza-Menu</a>
-            </div>
-            <div class="hero-cooking">
-              <p>Cooking process:</p>
-              <div class="hero-cooking-img">
-                <img src="./images/cooking-hero.jpg" alt="Cooking process" />
-                <span class="play-icon">
-                  <svg viewBox="0 0 40 40" fill="none">
-                    <defs>
-                      <linearGradient
-                        id="playGradient"
-                        x1="0"
-                        y1="0"
-                        x2="40"
-                        y2="40"
-                      >
-                        <stop offset="0%" stop-color="#FFA229" />
-                        <stop offset="100%" stop-color="#FF5924" />
-                      </linearGradient>
-                    </defs>
+            <div class="flex-reverse">
+              <div class="hero-links">
+                <a href="#" class="hero-links-order">To order</a>
+                <a href="#" class="hero-links-menu">Pizza-Menu</a>
+              </div>
+              <div class="hero-cooking">
+                <p>Cooking process:</p>
+                <div class="hero-cooking-img">
+                  <img src="./images/cooking-hero.jpg" alt="Cooking process" />
+                  <span class="play-icon">
+                    <svg viewBox="0 0 40 40" fill="none">
+                      <defs>
+                        <linearGradient
+                          id="playGradient"
+                          x1="0"
+                          y1="0"
+                          x2="40"
+                          y2="40"
+                        >
+                          <stop offset="0%" stop-color="#FFA229" />
+                          <stop offset="100%" stop-color="#FF5924" />
+                        </linearGradient>
+                      </defs>
 
-                    <path
-                      d="M12 7.5C12 6.3 13.3 5.6 14.4 6.2L34 17.5C35.5 18.4 35.5 20.6 34 21.5L14.4 32.8C13.3 33.4 12 32.7 12 31.5V7.5Z"
-                      stroke="url(#playGradient)"
-                      stroke-width="3"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    />
-                  </svg>
-                </span>
+                      <path
+                        d="M12 7.5C12 6.3 13.3 5.6 14.4 6.2L34 17.5C35.5 18.4 35.5 20.6 34 21.5L14.4 32.8C13.3 33.4 12 32.7 12 31.5V7.5Z"
+                        stroke="url(#playGradient)"
+                        stroke-width="3"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </span>
+                </div>
+              </div>
+            </div>
+            <div class="arrows">
+              <div class="arrow-top">
+                <svg
+                  class="curved-arrow"
+                  viewBox="0 0 180 160"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M5 5 L65 45 Q85 60 75 85 Q65 115 105 130 L155 150"
+                    fill="none"
+                    stroke="#BDB5AD"
+                    stroke-width="2"
+                    stroke-dasharray="9 10"
+                    stroke-linecap="round"
+                  />
+
+                  <path
+                    d="M140 150 L155 150 L150 135"
+                    fill="none"
+                    stroke="#BDB5AD"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <div class="arrow-bottom">
+                <svg
+                  class="curved-arrow"
+                  viewBox="0 0 180 160"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M5 5 L65 45 Q85 60 75 85 Q65 115 105 130 L155 150"
+                    fill="none"
+                    stroke="#BDB5AD"
+                    stroke-width="2"
+                    stroke-dasharray="9 10"
+                    stroke-linecap="round"
+                  />
+
+                  <path
+                    d="M140 150 L155 150 L150 135"
+                    fill="none"
+                    stroke="#BDB5AD"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
               </div>
             </div>
           </div>
+        </div>
+      </section>
+      <section class="menu">
+        <div class="container">
+          <h2 class="section-title">Menu</h2>
+          <ul class="menu-nav">
+            <li class="menu-nav-item menu-nav-item-active">
+              <a href="#">Show All</a>
+            </li>
+            <li class="menu-nav-item">
+              <a href="#">Meat</a>
+            </li>
+            <li class="menu-nav-item">
+              <a href="#">Vegetarian</a>
+            </li>
+            <li class="menu-nav-item">
+              <a href="#">Sea products</a>
+            </li>
+            <li class="menu-nav-item">
+              <a href="#">Mushroom</a>
+            </li>
+          </ul>
+          <ul class="menu-cards">
+            <li class="menu-card-item">
+              <div class="menu-img-wrapper">
+                <img src="./images/pizza-italian.png" alt="Italian pizza" />
+              </div>
+              <h3 class="menu-title">Italian</h3>
+              <p>
+                Filling: onion, potato, tomato, mushrooms, cheese, olives,
+                meat...
+              </p>
+              <ul class="menu-size">
+                <li class="menu-size-item">22</li>
+                <li class="menu-size-item active">28</li>
+                <li class="menu-size-item">33</li>
+              </ul>
+              <a href="#" class="menu-ingridients">+ Ingridients</a>
+              <div class="menu-price">
+                <p>8,35</p>
+                <span class="menu-amount">1</span>
+              </div>
+              <button class="menu-order">Order Now</button>
+            </li>
+            <li class="menu-card-item">
+              <div class="menu-img-wrapper">
+                <img src="./images/pizza-italian.png" alt="Italian pizza" />
+              </div>
+              <h3 class="menu-title">Italian</h3>
+              <p>
+                Filling: onion, potato, tomato, mushrooms, cheese, olives,
+                meat...
+              </p>
+              <ul class="menu-size">
+                <li class="menu-size-item">22</li>
+                <li class="menu-size-item active">28</li>
+                <li class="menu-size-item">33</li>
+              </ul>
+              <a href="#" class="menu-ingridients">+ Ingridients</a>
+              <div class="menu-price">
+                <p>8,35</p>
+                <span class="menu-amount">1</span>
+              </div>
+              <button class="menu-order">Order Now</button>
+            </li>
+            <li class="menu-card-item">
+              <div class="menu-img-wrapper">
+                <img src="./images/pizza-italian.png" alt="Italian pizza" />
+              </div>
+              <h3 class="menu-title">Italian</h3>
+              <p>
+                Filling: onion, potato, tomato, mushrooms, cheese, olives,
+                meat...
+              </p>
+              <ul class="menu-size">
+                <li class="menu-size-item">22</li>
+                <li class="menu-size-item active">28</li>
+                <li class="menu-size-item">33</li>
+              </ul>
+              <a href="#" class="menu-ingridients">+ Ingridients</a>
+              <div class="menu-price">
+                <p>8,35</p>
+                <span class="menu-amount">1</span>
+              </div>
+              <button class="menu-order">Order Now</button>
+            </li>
+            <li class="menu-card-item">
+              <div class="menu-img-wrapper">
+                <img src="./images/pizza-italian.png" alt="Italian pizza" />
+              </div>
+              <h3 class="menu-title">Italian</h3>
+              <p>
+                Filling: onion, potato, tomato, mushrooms, cheese, olives,
+                meat...
+              </p>
+              <ul class="menu-size">
+                <li class="menu-size-item">22</li>
+                <li class="menu-size-item active">28</li>
+                <li class="menu-size-item">33</li>
+              </ul>
+              <a href="#" class="menu-ingridients">+ Ingridients</a>
+              <div class="menu-price">
+                <p>8,35</p>
+                <span class="menu-amount">1</span>
+              </div>
+              <button class="menu-order">Order Now</button>
+            </li>
+          </ul>
         </div>
       </section>
     </main>

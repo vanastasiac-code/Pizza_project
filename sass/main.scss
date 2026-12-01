@@ -1,5 +1,6 @@
 @use './layouts/container';
 @use './layouts/header';
 @use './layouts/hero';
+@use './layouts/menu';
 
-@use './utils/reset';
+@use './utils';
