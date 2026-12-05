@@ -10,7 +10,7 @@
     background-clip: text;
     color: transparent;
 
-    @media screen and (min-width: 1400px) {
+    @media screen and (min-width: 1500px) {
       font-size: 34px;
     }
   }
@@ -38,7 +38,7 @@
     font-weight: 500;
     line-height: 1.2;
 
-    @media screen and (min-width: 1400px) {
+    @media screen and (min-width: 1500px) {
       display: inline-block;
     }
   }
@@ -62,7 +62,7 @@
 .nav {
   display: none;
 
-  @media screen and (min-width: 1400px) {
+  @media screen and (min-width: 1500px) {
     display: block;
   }
 
@@ -108,7 +108,7 @@
 }
 
 .burger-menu {
-  @media screen and (min-width: 1400px) {
+  @media screen and (min-width: 1500px) {
     display: none;
   }
 
