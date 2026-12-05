@@ -1,0 +1,12 @@
+@mixin gradient($background, $webkit, $clip, $color) {
+  background: $background;
+  -webkit-background-clip: $webkit;
+  background-clip: $clip;
+  color: $color;
+}
+
+@mixin flex($display, $align, $justify) {
+  display: $display;
+  align-items: $align;
+  justify-content: $justify;
+}

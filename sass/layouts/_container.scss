@@ -1,8 +1,8 @@
-@use '../utils/vars';
+@use '../utils' as *;
 
 body {
-  background: vars.$color-back;
-  color: vars.$color-text-main;
+  background: $color-back;
+  color: $color-text-main;
   font-family: 'Mulish', sans-serif;
   font-size: 20px;
   line-height: 1.5;
@@ -16,5 +16,16 @@ body {
   @media screen and (min-width: 1500px) {
     max-width: 1512px;
     padding: 0 130px;
+  }
+}
+
+.section-title {
+  font-weight: 800;
+  font-size: 48px;
+  line-height: 1.1;
+  color: $color-text-title;
+  text-align: center;
+  @media screen and (min-width: 1500px){
+    font-size: 69px;
   }
 }

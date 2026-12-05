@@ -5,10 +5,7 @@
     font-weight: 800;
     font-size: 24px;
     line-height: 1.1;
-    background: $color-accent-text;
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
+    @include gradient($color-accent-text, text, text, transparent);
 
     @media screen and (min-width: 1500px) {
       font-size: 34px;
@@ -16,9 +13,7 @@
   }
 
   &-nav {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
+    @include flex(flex, center, space-between);
     padding-top: 20px;
   }
 
@@ -44,9 +39,7 @@
   }
 
   &-basket {
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    @include flex(flex, center, center);
     width: 30px;
     height: 30px;
     border-radius: 50%;
@@ -79,17 +72,11 @@
 
     &:hover,
     &:focus {
-      background: $color-accent-text;
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
+      @include gradient($color-accent-text, text, text, transparent);
     }
 
     &-active {
-      background: $color-accent-text;
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
+      @include gradient($color-accent-text, text, text, transparent);
       position: relative;
 
       &::after {

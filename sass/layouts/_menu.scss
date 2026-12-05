@@ -1,15 +1,5 @@
 @use '../utils' as *;
 
-.section-title {
-  font-weight: 800;
-  font-size: 48px;
-  line-height: 1.1;
-  color: $color-text-title;
-  text-align: center;
-  @media screen and (min-width: 1500px){
-    font-size: 69px;
-  }
-}
 
 .menu {
   padding-top: 71px;
@@ -151,10 +141,7 @@
     position: relative;
     padding: 8px 31px;
     font-size: 10px;
-    background: $color-accent-text;
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
+    @include gradient($color-accent-text, text, text, transparent);
     @media screen and (min-width: 1500px){
       font-size: 16px;
       padding: 11px 51px;
@@ -181,9 +168,7 @@
   }
 
   &-price {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
+    @include flex(flex, center, space-between);
     gap: 50px;
 
     & > p {
@@ -225,9 +210,7 @@
       border-radius: 50%;
       width: 14px;
       height: 14px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
+      @include flex(flex, center, center);
       @media screen and (min-width: 1500px){
         font-size: 18px;
         width: 23px;
@@ -268,9 +251,7 @@
     background-size: cover;
     background-position: center;
     border-radius: 20px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    @include flex(flex, center, center);
     @media screen and (min-width: 1500px){
       margin-top: 54px;
       width: 1248px;
