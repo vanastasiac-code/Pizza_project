@@ -219,7 +219,7 @@ body {
   left: -65px;
   width: 128px;
   height: 134px;
-  background: url("../../images/fries-hero.png") center/contain no-repeat;
+  background: url("../images/fries-hero.png") center/contain no-repeat;
   transform: rotate(-18deg);
   filter: drop-shadow(-1.04px -7.77px 8.8px rgba(17, 8, 0, 0.48));
 }
@@ -240,7 +240,7 @@ body {
   right: -62px;
   width: 128px;
   height: 134px;
-  background: url(../../images/pizza-hero.png) center/contain no-repeat;
+  background: url(../images/pizza-hero.png) center/contain no-repeat;
   transform: rotate(2deg);
   filter: drop-shadow(0px 5.66px 8.75px rgba(17, 8, 0, 0.48));
 }
