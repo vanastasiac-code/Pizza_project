@@ -127,6 +127,12 @@
       line-height: 1;
       border-radius: 20px;
       background: $color-back-btn-event;
+      transition: transform 0.2s linear;
+
+      &:hover,
+      &:focus {
+        transform: scale(1.05, 1.05);
+      }
       @media screen and (min-width: 1500px) {
         font-size: 16px;
         padding: 11px 84px;

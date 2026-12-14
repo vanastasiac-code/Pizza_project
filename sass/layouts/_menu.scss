@@ -1,9 +1,8 @@
 @use '../utils' as *;
 
-
 .menu {
   padding-top: 71px;
-  @media screen and (min-width: 1500px){
+  @media screen and (min-width: 1500px) {
     padding-top: 112px;
   }
 
@@ -13,12 +12,11 @@
     align-items: center;
     gap: 14px;
     flex-wrap: wrap;
-    @media screen and (min-width: 1500px){
+    @media screen and (min-width: 1500px) {
       padding-top: 31px;
     }
 
     &-item {
-      padding: 12px 30px;
       color: $color-text-title;
       font-size: 14px;
       line-height: 1.3;
@@ -26,14 +24,28 @@
       border-color: $color-back-card;
       border-radius: 62px;
       box-shadow: 0px 5.5px 24.46px 0px rgba(255, 107, 0, 0.06);
-      @media screen and (min-width: 1500px){
+      @media screen and (min-width: 1500px) {
         font-size: 22px;
         line-height: 1.1;
-        padding: 20px 69px;
       }
 
       &-active {
         background: $color-back-btn;
+      }
+
+      & a {
+        display: inline-block;
+        padding: 12px 30px;
+        transition: transform 0.2s linear;
+
+        &:hover,
+        &:focus {
+          transform: scale(1.05, 1.05);
+        }
+
+        @media screen and (min-width: 1500px) {
+          padding: 20px 69px;
+        }
       }
     }
   }
@@ -43,7 +55,7 @@
     display: grid;
     gap: 48px 14px;
     grid-template-columns: 1fr 1fr;
-    @media screen and (min-width: 1500px){
+    @media screen and (min-width: 1500px) {
       margin-top: 112px;
       grid-template-columns: repeat(4, 1fr);
       gap: 22px;
@@ -59,7 +71,7 @@
     flex-direction: column;
     align-items: center;
     gap: 12px;
-    @media screen and (min-width: 1500px){
+    @media screen and (min-width: 1500px) {
       padding: 0 25px 23px 27px;
       gap: 20px;
       border-radius: 30px;
@@ -72,7 +84,7 @@
     height: 96px;
     margin-top: -34px;
     filter: drop-shadow(0px 0px 15.29px rgba(255, 138, 0, 0.18));
-    @media screen and (min-width: 1500px){
+    @media screen and (min-width: 1500px) {
       width: 159px;
       height: 157px;
       margin-top: -57px;
@@ -90,14 +102,14 @@
     font-size: 16px;
     color: $color-text-title;
     text-align: center;
-    @media screen and (min-width: 1500px){
+    @media screen and (min-width: 1500px) {
       font-size: 26px;
     }
   }
 
   & p {
     font-size: 8px;
-    @media screen and (min-width: 1500px){
+    @media screen and (min-width: 1500px) {
       font-size: 12px;
     }
   }
@@ -106,7 +118,7 @@
     display: flex;
     gap: 12px;
     flex-direction: column;
-    @media screen and (min-width: 1500px){
+    @media screen and (min-width: 1500px) {
       gap: 20px;
     }
   }
@@ -115,7 +127,7 @@
     display: flex;
     align-items: center;
     gap: 22px;
-    @media screen and (min-width: 1500px){
+    @media screen and (min-width: 1500px) {
       gap: 37px;
     }
 
@@ -124,7 +136,7 @@
       padding: 7px;
       border: 1px solid $color-text-main;
       border-radius: 50%;
-      @media screen and (min-width: 1500px){
+      @media screen and (min-width: 1500px) {
         font-size: 16px;
         padding: 10px;
       }
@@ -142,7 +154,13 @@
     padding: 8px 31px;
     font-size: 10px;
     @include gradient($color-accent-text, text, text, transparent);
-    @media screen and (min-width: 1500px){
+    transition: transform 0.2s linear;
+
+    &:hover,
+    &:focus {
+      transform: scale(1.05, 1.05);
+    }
+    @media screen and (min-width: 1500px) {
       font-size: 16px;
       padding: 11px 51px;
     }
@@ -160,7 +178,7 @@
       -webkit-mask-composite: xor;
       mask-composite: exclude;
       pointer-events: none;
-      @media screen and (min-width: 1500px){
+      @media screen and (min-width: 1500px) {
         padding: 2px;
         border-radius: 84px;
       }
@@ -177,7 +195,7 @@
       line-height: 1.1;
       color: $color-text-title;
       position: relative;
-      @media screen and (min-width: 1500px){
+      @media screen and (min-width: 1500px) {
         font-size: 26px;
       }
 
@@ -187,7 +205,7 @@
         position: absolute;
         top: 0;
         right: -7px;
-        @media screen and (min-width: 1500px){
+        @media screen and (min-width: 1500px) {
           font-size: 16px;
           right: -12px;
         }
@@ -199,7 +217,7 @@
     display: flex;
     gap: 4px;
     align-items: center;
-    @media screen and (min-width: 1500px){
+    @media screen and (min-width: 1500px) {
       font-size: 22px;
       gap: 9px;
     }
@@ -211,7 +229,7 @@
       width: 14px;
       height: 14px;
       @include flex(flex, center, center);
-      @media screen and (min-width: 1500px){
+      @media screen and (min-width: 1500px) {
         font-size: 18px;
         width: 23px;
         height: 23px;
@@ -234,7 +252,14 @@
     box-shadow: 0px 4.64px 20.64px 0px rgba(255, 107, 0, 0.06);
     border: none;
     border-radius: 51px;
-    @media screen and (min-width: 1500px){
+    cursor: pointer;
+    transition: transform 0.2s linear;
+
+    &:hover,
+    &:focus {
+      transform: scale(1.05, 1.05);
+    }
+    @media screen and (min-width: 1500px) {
       padding: 15px 47px;
       font-size: 18px;
       border-radius: 84px;
@@ -252,7 +277,7 @@
     background-position: center;
     border-radius: 20px;
     @include flex(flex, center, center);
-    @media screen and (min-width: 1500px){
+    @media screen and (min-width: 1500px) {
       margin-top: 54px;
       width: 1248px;
       height: 286px;
@@ -275,7 +300,7 @@
       color: $color-text-title;
       text-transform: uppercase;
       text-shadow: 1px 2px 0px rgba(14, 4, 4, 0.38);
-      @media screen and (min-width: 1500px){
+      @media screen and (min-width: 1500px) {
         font-size: 44px;
       }
     }
